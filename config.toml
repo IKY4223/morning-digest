@@ -1,0 +1,5 @@
+stock_days = 7
+ad_pct = 15
+min_orders = 5
+drop_pct = 30
+urgent_drop_pct = 50

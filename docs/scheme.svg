@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 255" role="img" aria-label="Как данные попадают в сводку">
+<rect width="1200" height="255" fill="white"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#9AA5B1"/></marker></defs>
+<g font-family="Fira Sans, Arial, sans-serif" fill="#1F2933" text-anchor="middle" font-size="16">
+<g transform="translate(105 72)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#9AA5B1" stroke-width="2"/><text y="-5" font-weight="bold" font-size="19">Две таблицы</text><text y="19">Продажи и товары</text></g>
+<g transform="translate(355 72)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#2F6F5E" stroke-width="2"/><text y="-5" font-weight="bold" font-size="19">Правила</text><text y="19">Расчёт рисков</text></g>
+<g transform="translate(605 72)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#B7791F" stroke-width="2" stroke-dasharray="7 5"/><text y="-5" font-weight="bold" font-size="19">Groq</text><text y="19">Выбор действия</text></g>
+<g transform="translate(855 72)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#2F6F5E" stroke-width="2"/><text y="-5" font-weight="bold" font-size="19">Проверка</text><text y="19">Сборка сводки</text></g>
+<g transform="translate(1105 72)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#9AA5B1" stroke-width="2"/><text y="-5" font-weight="bold" font-size="19">Telegram</text><text y="19">Чат магазина</text></g>
+<g transform="translate(855 201)"><rect x="-92" y="-36" width="184" height="72" rx="8" fill="white" stroke="#9AA5B1" stroke-width="2"/><text y="-5" font-weight="bold" font-size="19">out/</text><text y="19">JSON и текст</text></g>
+<path d="M198 72h62" stroke="#9AA5B1" stroke-width="2" marker-end="url(#a)"/><text x="230" y="60">Данные</text>
+<path d="M448 72h62" stroke="#9AA5B1" stroke-width="2" marker-end="url(#a)"/><text x="480" y="60">Сигналы</text>
+<path d="M698 72h62" stroke="#9AA5B1" stroke-width="2" marker-end="url(#a)"/><text x="730" y="60">Выбор</text>
+<path d="M948 72h62" stroke="#9AA5B1" stroke-width="2" marker-end="url(#a)"/><text x="980" y="60">Текст</text>
+<path d="M855 109v54" stroke="#9AA5B1" stroke-width="2" marker-end="url(#a)"/><text x="890" y="141">Копия</text>
+<path d="M355 109V201H670V94H761" stroke="#2F6F5E" fill="none" stroke-width="2" marker-end="url(#a)"/><text x="510" y="188">Расчёты и совет по правилам</text></g></svg>
